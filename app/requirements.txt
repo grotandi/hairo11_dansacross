@@ -1,0 +1,8 @@
+PySide6
+PySDL3
+roslibpy
+opencv-python
+pyqtgraph
+PyOpenGL
+PyYAML
+numpy

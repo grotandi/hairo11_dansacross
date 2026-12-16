@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+app/wsl_log.txt
+build/
+install/
+log/
+app/sounds/generated/
+# 自分で用意した音（著作権のある音源は GitHub に上げない）
+app/sounds/*.wav
+app/sounds/*.mp3
+logs/
